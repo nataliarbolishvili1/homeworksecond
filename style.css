@@ -1,0 +1,19 @@
+section{
+  background-color:antiquewhite;  
+  width: 1400px;
+  height: 692px;
+}
+span{
+    color: green;
+}
+text{
+    color: orangered;
+}
+.dog{
+    width: 1200px;
+    height: 590px;
+    margin: 102px 200px 0px 0px;
+}
+.instagram{
+    size: 60px;
+}
